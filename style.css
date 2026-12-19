@@ -1,0 +1,14 @@
+:root{--page:#FBF7F0;--surface:#FFFDF8;--title:#4A3222;--subtitle:#7A5C3E;--body:#2B2118;--muted:#6B5A48;--gold:#C8A15A;--box:#F3EBDD;--line:#DCCDB4;--th:#4B3020}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--body);font:16px/1.55 "Noto Sans","Segoe UI",Roboto,Arial,sans-serif}
+header{background:var(--th);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:12px}
+header img{width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);background:var(--page)}
+header a{color:#fff;text-decoration:none;font:600 20px "Noto Serif",Georgia,serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 48px}
+h1,h2{font-family:"Noto Serif",Georgia,serif;color:var(--title)}
+h1{font-size:30px;margin:0 0 4px}
+h2{font-size:21px;margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.sub{font-style:italic;color:var(--subtitle);margin:0 0 20px}
+.box{background:var(--box);border-left:5px solid var(--gold);padding:12px 16px;margin:16px 0}
+a{color:var(--title)}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:20px;border-top:1px solid var(--line)}
